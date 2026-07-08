@@ -45,7 +45,7 @@ services:
       start_period: 10s
 
   user-service:
-    image: surajkumarjha007/swiftride-userservice:0.1
+    image: surajkumarjha007/swiftride-userservice:latest
     ports:
       - "${USER_SERVICE_PORT}:4001"
     env_file:
@@ -63,7 +63,7 @@ services:
       start_period: 15s
 
   captain-service:
-    image: surajkumarjha007/swiftride-captainservice:0.1
+    image: surajkumarjha007/swiftride-captainservice:latest
     ports:
       - "${CAPTAIN_SERVICE_PORT}:4002"
     env_file:
@@ -81,7 +81,7 @@ services:
       start_period: 15s
 
   ride-service:
-    image: surajkumarjha007/swiftride-rideservice:0.1
+    image: surajkumarjha007/swiftride-rideservice:latest
     ports:
       - "${RIDE_SERVICE_PORT}:4003"
     env_file:
@@ -99,7 +99,7 @@ services:
       start_period: 15s
 
   fare-service:
-    image: surajkumarjha007/swiftride-fareservice:0.1
+    image: surajkumarjha007/swiftride-fareservice:latest
     ports:
       - "${FARE_SERVICE_PORT}:4004"
     env_file:
@@ -117,7 +117,7 @@ services:
       start_period: 15s
 
   payment-service:
-    image: surajkumarjha007/swiftride-paymentservice:0.1
+    image: surajkumarjha007/swiftride-paymentservice:latest
     ports:
       - "${PAYMENT_SERVICE_PORT}:4005"
     env_file:
@@ -135,7 +135,7 @@ services:
       start_period: 30s
 
   gateway:
-    image: surajkumarjha007/swiftride-gateway:0.1
+    image: surajkumarjha007/swiftride-gateway:latest
     ports:
       - "${GATEWAY_PORT}:4000"
     env_file:
@@ -163,7 +163,7 @@ services:
       start_period: 60s
 
   frontend:
-    image: surajkumarjha007/swiftride-frontend:0.1
+    image: surajkumarjha007/swiftride-frontend:latest
     ports:
       - "${FRONTEND_PORT}:3000"
     env_file:
